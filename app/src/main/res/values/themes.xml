@@ -1,0 +1,11 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme (light theme so the demo always looks the same) -->
+    <style name="Base.Theme.HydroHomeDelivery" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/brand_blue</item>
+        <item name="colorPrimaryDark">@color/brand_dark</item>
+        <item name="colorSecondary">@color/brand_dark</item>
+        <item name="android:windowBackground">@color/brand_bg</item>
+    </style>
+
+    <style name="Theme.HydroHomeDelivery" parent="Base.Theme.HydroHomeDelivery" />
+</resources>

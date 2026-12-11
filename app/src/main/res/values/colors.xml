@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- HydroHome Delivery brand colors -->
+    <color name="brand_blue">#0277BD</color>
+    <color name="brand_dark">#01579B</color>
+    <color name="brand_light">#B3E5FC</color>
+    <color name="brand_bg">#F1F8FC</color>
+    <color name="text_dark">#263238</color>
+    <color name="text_grey">#607D8B</color>
+    <color name="danger_red">#C62828</color>
+</resources>

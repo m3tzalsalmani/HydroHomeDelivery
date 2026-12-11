@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Same light theme in dark mode, so colors stay consistent -->
+    <style name="Base.Theme.HydroHomeDelivery" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/brand_blue</item>
+        <item name="colorPrimaryDark">@color/brand_dark</item>
+        <item name="colorSecondary">@color/brand_dark</item>
+        <item name="android:windowBackground">@color/brand_bg</item>
+    </style>
+</resources>
